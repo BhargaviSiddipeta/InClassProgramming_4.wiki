@@ -17,8 +17,6 @@ Firstly account and password are changed in the application.Initially both were 
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_4/blob/master/Documentation/6.PNG)
 
-![](https://github.com/BhargaviSiddipeta/InClassProgramming_4/blob/master/Documentation/7.PNG)
-
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_4/blob/master/Documentation/8.PNG)
 
 
