@@ -52,6 +52,6 @@ Also the app translated users input only to Spanish. But now app has been desgin
 
 
 
-Partner's wiki :
+Partner's wiki : https://github.com/shruthipinnamwar/CS5551-ASE-ICP/wiki/ICP4-Translate-Android-App
 
 
