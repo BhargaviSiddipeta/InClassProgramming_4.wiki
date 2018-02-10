@@ -9,17 +9,22 @@ Also the app translated users input only to Spanish. But now app has been desgin
 
 1. Login page looks like this 
 
+
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_4/blob/master/Documentation/1.PNG)
 
 
 2. User is prompted to enter username, password
+
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_4/blob/master/Documentation/2.PNG)
 
 
 3. After logging in succesfully,type text thats needs to be translated
 
+
+
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_4/blob/master/Documentation/3.PNG)
+
 
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_4/blob/master/Documentation/4.PNG)
@@ -27,17 +32,26 @@ Also the app translated users input only to Spanish. But now app has been desgin
 
 4. Choose from various language options 
 
+
+
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_4/blob/master/Documentation/5.PNG)
+
 
 5. Arabic is choosen here.
 
+
+
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_4/blob/master/Documentation/6.PNG)
 
+
 6. On the click of convert button, the text is translated into Arabic and displayed on the screen
+
+
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_4/blob/master/Documentation/8.PNG)
 
 
 
+Partner's wiki :
 
 
